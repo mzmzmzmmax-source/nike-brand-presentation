@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<defs><linearGradient id="upper" x2="0" y2="1"><stop stop-color="#34383d"/><stop offset="1" stop-color="#08090b"/></linearGradient><linearGradient id="sole" x2="0" y2="1"><stop stop-color="#f8f8f8"/><stop offset="1" stop-color="#cfd2d5"/></linearGradient><linearGradient id="air"><stop stop-color="#aebbc4" stop-opacity=".35"/><stop offset=".5" stop-color="#eef6ff" stop-opacity=".8"/><stop offset="1" stop-color="#7b8994" stop-opacity=".4"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<ellipse cx="505" cy="447" rx="395" ry="25" fill="#000" opacity=".17" filter="url(#shadow)"/>
+<path d="M100 357 Q160 330 236 319 L365 256 Q435 213 509 222 L600 270 Q659 291 740 307 L861 339 Q899 351 904 382 L892 405 Q850 424 786 424 L174 424 Q113 422 89 399Z" fill="url(#upper)" stroke="#16191d" stroke-width="8"/>
+<path d="M105 383 Q235 398 374 391 L625 387 Q770 390 891 374 L900 402 Q881 430 822 438 L185 438 Q121 434 95 410Z" fill="url(#sole)" stroke="#aeb4b9" stroke-width="5"/>
+<path d="M631 364 Q718 357 813 365 Q854 369 882 381 L877 412 Q833 422 785 420 L636 416Z" fill="url(#air)" stroke="#98a5af" stroke-width="7"/>
+<path d="M640 380 Q724 370 798 380" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="5"/>
+<path d="M166 349 Q207 298 269 292 L365 256 Q425 227 495 239 L583 285 L550 322 Q477 315 408 339 L295 370Z" fill="#1c2025"/>
+<path d="M255 307 L366 263 Q423 239 481 250 L538 282" fill="none" stroke="#656d75" stroke-width="9" stroke-linecap="round"/>
+<path d="M318 276 L394 327 M350 263 L426 316 M384 252 L456 304 M420 248 L487 294" stroke="#d9dde0" stroke-width="10" stroke-linecap="round"/>
+<path d="M469 300 Q514 290 561 304" stroke="#f4f4f4" stroke-width="12" stroke-linecap="round"/>
+<path d="M489 321 Q526 330 555 320" stroke="#111" stroke-width="7" fill="none"/>
+<path d="M197 358 Q237 340 275 348" stroke="#f5f5f5" stroke-width="7" stroke-linecap="round"/>
+<path d="M700 305 Q742 294 786 313" stroke="#aeb4b9" stroke-width="6" fill="none"/>
+<path d="M840 343 L859 361" stroke="#f4f4f4" stroke-width="6"/>
+<path d="M105 394 Q180 411 278 408 L594 408" stroke="#fff" stroke-opacity=".55" stroke-width="5" fill="none"/>
+<text x="690" y="350" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#f3f4f5" opacity=".9">AIR 270</text>
+<path d="M116 410 Q130 421 159 423 M867 409 Q884 407 892 396" stroke="#444" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>
