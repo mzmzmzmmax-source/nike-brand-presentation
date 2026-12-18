@@ -155,6 +155,7 @@ button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
   animation:none;
   filter:drop-shadow(0 12px 12px rgba(0,0,0,.18));
 }
+.image-fallback-label{display:none;position:absolute;inset:0;align-items:center;justify-content:center;color:#777;font-size:13px;letter-spacing:.04em}.aj-white-stage.image-unavailable .image-fallback-label{display:flex}
 .aj-pick-hint{
   position:absolute;
   bottom:6px;
@@ -173,6 +174,7 @@ button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
 
 /* Hero shoe */
 .hero-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:340px}
+.cover-visual{min-height:240px}
 .hero-shoe{width:min(92%,540px);height:auto;position:relative;z-index:2;
   filter:drop-shadow(0 34px 40px rgba(0,0,0,.85)) drop-shadow(0 0 70px rgba(255,90,31,.35));
   animation:none!important;transform-origin:center}
@@ -310,7 +312,7 @@ button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
 <!-- Slides -->
 <main class="slides" id="slides">
 
-<!-- Slide 0: Cover -->
+<!-- Slide 0: Cover (no product photo) -->
 <section class="slide active" data-title="آغاز" data-act="0">
   <div class="slide-grid">
     <div class="copy">
@@ -320,12 +322,9 @@ button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
       <div class="quote">«اگر محصول را فراموش کنیم، چه چیزی از یک برند در ذهن انسان باقی می‌ماند؟»</div>
       <div class="tags"><span class="tag">مدیریت بازرگانی</span><span class="tag">مطالعه موردی</span><span class="tag">نایکی</span></div>
     </div>
-    <div class="visual hero-visual">
+    <div class="visual hero-visual cover-visual" aria-hidden="true">
       <div class="watermark">JUST DO IT</div>
       <div class="glow-ring"></div>
-      <img class="hero-shoe" id="heroShoe" alt="Nike Shoe"
-           src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/9ddcca16-c810-431e-aacb-e2a9ddc4cffd/WMNS+NIKE+WAFFLE+DEBUT.png"
-           onerror="handleImgFallback(this,'waffle')">
     </div>
   </div>
 </section>
@@ -538,7 +537,7 @@ button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
   </div>
 </section>
 
-<!-- Slide 10: Jordan (EXACT RED/BLACK/WHITE AIR JORDAN 1 PHOTO) -->
+<!-- Slide 10: Jordan (Air Jordan 1 Chicago product photo) -->
 <section class="slide" data-title="مایکل جردن" data-act="3">
   <div class="slide-grid">
     <div class="copy">
@@ -555,13 +554,14 @@ button:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
         <div class="big">1984</div>
         <h3>ورزشکار + روایت + محصول</h3>
 
-        <div class="aj-white-stage" id="jordanStage" onclick="document.getElementById('jordanFileInput').click()" title="برای انتخاب دقیق همین عکس از گالری کلیک کنید">
-          <img class="aj-white-img" id="jordanPhoto" alt="Air Jordan 1 Chicago Red Black White"
-               src="air-jordan-1-chicago.svg">
-          <span class="aj-pick-hint">📷 برای گذاشتن عکس ارسالی از گالری بزنید</span>
+        <div class="aj-white-stage" id="jordanStage">
+          <img class="aj-white-img" id="jordanPhoto"
+               alt="Air Jordan 1 High Chicago؛ کفش قرمز، سفید و مشکی"
+               src="https://www.clb23.com/cdn/shop/files/638808AE-E5DC-42B6-9452-EF024AC1471D.jpg?v=1750992220&width=1400"
+               loading="lazy" decoding="async"
+               onerror="this.style.display='none';this.parentElement.classList.add('image-unavailable')">
+          <span class="image-fallback-label">Air Jordan 1 · Chicago (1985)</span>
         </div>
-
-        <input type="file" id="jordanFileInput" accept="image/*" style="display:none" onchange="loadCustomJordanPhoto(event)">
 
         <figcaption class="product-caption">Air Jordan 1 · تصویر محصول قرمز/مشکی/سفید</figcaption>
       </div>
